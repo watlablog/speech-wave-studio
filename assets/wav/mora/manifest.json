@@ -1,0 +1,938 @@
+[
+  {
+    "filename": "p-001_a.wav",
+    "kana": "あ",
+    "target_label": "a",
+    "sha256": {
+      "adult_male": "1e4fcf95b53220ead54e2c6e549398ebf33b467d25d03d2b3e4d0606c6d6ed09",
+      "adult_female": "7702b59e558d00534b87d96f9f478d5bb0d6830fd98244cf70e58ed4b1351750"
+    }
+  },
+  {
+    "filename": "p-002_i.wav",
+    "kana": "い",
+    "target_label": "i",
+    "sha256": {
+      "adult_male": "d3420efad5e080aa00b4a0b0309403d5e78461731ee1d8d2b97c18660ae48687",
+      "adult_female": "2b6ffa20cfcf4e2dc1942461b5796f14b724d820b24f02a071557c312dda58d7"
+    }
+  },
+  {
+    "filename": "p-003_u.wav",
+    "kana": "う",
+    "target_label": "u",
+    "sha256": {
+      "adult_male": "e48aed5ef866fe810226cd9ae792c56a8026ec5df3bca9c197bde53668a0503f",
+      "adult_female": "42fa0c5b1ab2e189641b15038b26bc922ee56f88b8542d3e0a98cdc74e2453e2"
+    }
+  },
+  {
+    "filename": "p-004_e.wav",
+    "kana": "え",
+    "target_label": "e",
+    "sha256": {
+      "adult_male": "629501582b4e52386d441583f166cd77b8be7750e9a143eb5d299348bb4d5861",
+      "adult_female": "2007b7a5f089ef38ca170e7f5e7a394568e2ae2d0092bdda706f1f1c0965ef62"
+    }
+  },
+  {
+    "filename": "p-005_o.wav",
+    "kana": "お",
+    "target_label": "o",
+    "sha256": {
+      "adult_male": "277929be1d77773054eb48914ef1ed3e99684335172bfacc6d8229868aecd4c2",
+      "adult_female": "ab53a5c5ef6345832778c9b211ed4b19889ce7898d70bbd422d703dc1a50b655"
+    }
+  },
+  {
+    "filename": "p-006_k_a.wav",
+    "kana": "か",
+    "target_label": "k_a",
+    "sha256": {
+      "adult_male": "f5073d45435f7375d17e89af364061ccb8f9a7ca67552b9b90be35bef5485828",
+      "adult_female": "9e702d6f46a8924d6e8f1127644f83360ffbbfc551380e1e146cbcc24887979e"
+    }
+  },
+  {
+    "filename": "p-007_k_i.wav",
+    "kana": "き",
+    "target_label": "k_i",
+    "sha256": {
+      "adult_male": "975b646ab1441a466faba078eb19f7723dad9a1ea648f2f4cf04802f3ab3dc11",
+      "adult_female": "c25c8ad5c88f9b63c270a85f050ffa72479e2ed1e7265d581a84c5654a4195b2"
+    }
+  },
+  {
+    "filename": "p-008_k_u.wav",
+    "kana": "く",
+    "target_label": "k_u",
+    "sha256": {
+      "adult_male": "24d761adebaf53b67af6be01f73892008193b2201a63438e5025295300e7b05a",
+      "adult_female": "cf07a279980cc09c02e3c787808b4ad133ace6f766b90bc5af50772054c60343"
+    }
+  },
+  {
+    "filename": "p-009_k_e.wav",
+    "kana": "け",
+    "target_label": "k_e",
+    "sha256": {
+      "adult_male": "966c61f13939a7ab725d60fd0c7d5a6f108236b5f4e34ef5a2b67ad9f48b4c46",
+      "adult_female": "b477324fadfd3c90b2168166231e48fd0c70bab558b91aced9ae85ca58fc2f0c"
+    }
+  },
+  {
+    "filename": "p-010_k_o.wav",
+    "kana": "こ",
+    "target_label": "k_o",
+    "sha256": {
+      "adult_male": "b407bde0ba196734fce930ac83f3c61f3de4ebd18dd40cc9ff4a9d73413d08d4",
+      "adult_female": "f3c0fad8991b0e593898f7b57ad37c40175fb4b0ae223ae0eabc4cfa43581bac"
+    }
+  },
+  {
+    "filename": "p-011_s_a.wav",
+    "kana": "さ",
+    "target_label": "s_a",
+    "sha256": {
+      "adult_male": "3320ec9c299f0c03c5b1b9bd82cbf44dd3911c79bb3ba560a861b279ddfaae0a",
+      "adult_female": "c849247ef5bea109d3623fb7201828de13efd12bd57c4e1ecd86bb41ded97e6a"
+    }
+  },
+  {
+    "filename": "p-012_sh_i.wav",
+    "kana": "し",
+    "target_label": "sh_i",
+    "sha256": {
+      "adult_male": "9612bb9c3f6bc5441bebd2b20f21a9e90eab5ef9054a225cec9b3d674634090e",
+      "adult_female": "cc44102fb528f492b561cdc5536c400a6ad028e3daea53c736891e8985bf6dcf"
+    }
+  },
+  {
+    "filename": "p-013_s_u.wav",
+    "kana": "す",
+    "target_label": "s_u",
+    "sha256": {
+      "adult_male": "84115d2f0814eb2751b263b7f7c5000a945de8621f0355531d95665639eb3ec5",
+      "adult_female": "601f4e6e5b656200d1f75a00b5f773c797e3fb7072d5f0ab8d76548122590153"
+    }
+  },
+  {
+    "filename": "p-014_s_e.wav",
+    "kana": "せ",
+    "target_label": "s_e",
+    "sha256": {
+      "adult_male": "42fb423a13396e851ca473357278684c30480f3d3c4c1ab2087c357a2d1954b5",
+      "adult_female": "87e836655d58a511bbe8c01ea15eba211f02fd1c7ab2a982efdab885ae39b5de"
+    }
+  },
+  {
+    "filename": "p-015_s_o.wav",
+    "kana": "そ",
+    "target_label": "s_o",
+    "sha256": {
+      "adult_male": "a6856f54d2aabb19d065327a38759bd99f2aaadc7184ae805d71d9967ca37692",
+      "adult_female": "97258dadf0460dbfe7ba41c6306cc2998eab517ad3d64fbe00f15c30d9b82571"
+    }
+  },
+  {
+    "filename": "p-016_t_a.wav",
+    "kana": "た",
+    "target_label": "t_a",
+    "sha256": {
+      "adult_male": "39e4d069fe79ab2d32a27ae5a206875a23e3ca13a87e8d42e552555ac391c50c",
+      "adult_female": "3dd3fd5c9fdfa5e818988363065da46795336b9811c817e6132d1f4b164ab6e3"
+    }
+  },
+  {
+    "filename": "p-017_ch_i.wav",
+    "kana": "ち",
+    "target_label": "ch_i",
+    "sha256": {
+      "adult_male": "b3cda9c0a410b8d09aa64b9fa17c74769f5cf208a734b2781c74404e83df98f9",
+      "adult_female": "53956d39663fdb7b24274b97280a5d4dac17167eb60507e17fbc7b167710a7a1"
+    }
+  },
+  {
+    "filename": "p-018_ts_u.wav",
+    "kana": "つ",
+    "target_label": "ts_u",
+    "sha256": {
+      "adult_male": "f607da261ca80b5542f0704ca05f3ea96a240fe14ac5180d38eb0aa3de191732",
+      "adult_female": "36ee19821593c3bf8454789460d9993af7f7336439346f36833f9e7ecb31eb4f"
+    }
+  },
+  {
+    "filename": "p-019_t_e.wav",
+    "kana": "て",
+    "target_label": "t_e",
+    "sha256": {
+      "adult_male": "08cbe5cb90674792a050dae3047225739de05c796a838677a0343bdfc7b57b24",
+      "adult_female": "339aa21efe0768b32baa83d8450cc2b60a023c96255c93737129b535156d0a1b"
+    }
+  },
+  {
+    "filename": "p-020_t_o.wav",
+    "kana": "と",
+    "target_label": "t_o",
+    "sha256": {
+      "adult_male": "332e1c6e501f1f5e90fcfdafed4c270609e7a470e50f267028228c39715119a1",
+      "adult_female": "5b1e58032caeb3cf05ddb76e80724c19c57c42dbbc235dfd2f1e44bb26d97731"
+    }
+  },
+  {
+    "filename": "p-021_n_a.wav",
+    "kana": "な",
+    "target_label": "n_a",
+    "sha256": {
+      "adult_male": "96c176e3f7edffca0d935487695920636ac1125e28c7578eb8ac12e77707f1a7",
+      "adult_female": "767ed5afe60f23ff03fb10e7293d563e3ccdeb207d09efd77042ab04848df47e"
+    }
+  },
+  {
+    "filename": "p-022_n_i.wav",
+    "kana": "に",
+    "target_label": "n_i",
+    "sha256": {
+      "adult_male": "caf8c40e16a67cc619a0fafa99b6d04b557a5ab4f3efbb633bf6b635ff356e45",
+      "adult_female": "974209b8a327a868a72911c97f2bf251edcce073b08fe673dc80c4e981dc3bc1"
+    }
+  },
+  {
+    "filename": "p-023_n_u.wav",
+    "kana": "ぬ",
+    "target_label": "n_u",
+    "sha256": {
+      "adult_male": "99bb1438f829501539bf4d259bf097d6d58ec54685a4b07d47612e76c386e8ff",
+      "adult_female": "beadfe5b272d7add7f98ee5d5271a3f22c5c99b47933530458e8ec2900b0425e"
+    }
+  },
+  {
+    "filename": "p-024_n_e.wav",
+    "kana": "ね",
+    "target_label": "n_e",
+    "sha256": {
+      "adult_male": "432bebef6f59caafbaeaf475a51848d13dab62a09467787aa7a47e8f06353279",
+      "adult_female": "4c6a8fd368342c4f2b9816f03220efa75d19eed134a64f627c424f95f9b0f2cf"
+    }
+  },
+  {
+    "filename": "p-025_n_o.wav",
+    "kana": "の",
+    "target_label": "n_o",
+    "sha256": {
+      "adult_male": "86fdb9f9f99f4da46873b5ac623a2ebeebaa73c8df23a34c11801d81a9472949",
+      "adult_female": "776a746a8849c3e592efb3a96961e8c502c44507d31f154fb0ca75ca77097a56"
+    }
+  },
+  {
+    "filename": "p-026_h_a.wav",
+    "kana": "は",
+    "target_label": "h_a",
+    "sha256": {
+      "adult_male": "84b1ee58a7393c6f2cf03122234203441f55d105b9316b2ee30eed39d9480c4c",
+      "adult_female": "2c29d93748c4d0becde9d8e6cd2e2c3ed4030817b58bed05aafe04107efafd94"
+    }
+  },
+  {
+    "filename": "p-027_h_i.wav",
+    "kana": "ひ",
+    "target_label": "h_i",
+    "sha256": {
+      "adult_male": "d014014de76da74f671532f52bdff96ea7b862c2a75a74e8626fad54378896f2",
+      "adult_female": "72a4328e0ee679aaff0695dc0035eb97007178018d146cecf90ea9fc7d8e8248"
+    }
+  },
+  {
+    "filename": "p-028_f_u.wav",
+    "kana": "ふ",
+    "target_label": "f_u",
+    "sha256": {
+      "adult_male": "928702d736741375c08652d47253ea3c7e308e2092fe5c2831464a5175635800",
+      "adult_female": "a99a138df91bceec811b53b8a8a6ab3c8a4711f05890fa9844a6f1acdcba5e70"
+    }
+  },
+  {
+    "filename": "p-029_h_e.wav",
+    "kana": "へ",
+    "target_label": "h_e",
+    "sha256": {
+      "adult_male": "be09cdf9c366e71af9383cb63c345d9c28c309daaee924193bfa7349e47c970a",
+      "adult_female": "0205341d535c03a3036e76bfa09d8fd6891567251dd35529ec7000c5ace8ae43"
+    }
+  },
+  {
+    "filename": "p-030_h_o.wav",
+    "kana": "ほ",
+    "target_label": "h_o",
+    "sha256": {
+      "adult_male": "2fbc0c8c070cd40664329a780bbfaf1f596f7c02444c2221a6ed2fb4d0d6d052",
+      "adult_female": "0bcc01aa1e270fad4a44677439832423dd88cb29e13d2b9c51ac8169bb41aade"
+    }
+  },
+  {
+    "filename": "p-031_m_a.wav",
+    "kana": "ま",
+    "target_label": "m_a",
+    "sha256": {
+      "adult_male": "d2cb1bfc47b412f3d87a23efc402d6cc56d54f2c9fef3b0aed8611ebf62829c4",
+      "adult_female": "0525df7edd8d319b1a2417a72dcf65c21d4a5a81ac224df192dcad5842b165bc"
+    }
+  },
+  {
+    "filename": "p-032_m_i.wav",
+    "kana": "み",
+    "target_label": "m_i",
+    "sha256": {
+      "adult_male": "197342ee417c707811839c8589047b02880bc7c1f986f78565fb2159b2c50810",
+      "adult_female": "8ae0b3c0262d7e7f958b0a45fc61e53ad5b2adb53e3ad8790cb07d1031a6adf9"
+    }
+  },
+  {
+    "filename": "p-033_m_u.wav",
+    "kana": "む",
+    "target_label": "m_u",
+    "sha256": {
+      "adult_male": "3b35cdc79b8d1b9513a4a5dd6ada2563809204d244d6e2dca5e9ff0663891be7",
+      "adult_female": "ded7b855d1b0e5d6b94d729c4465822c3712653d04ef60d1cfb0eacc1c83244b"
+    }
+  },
+  {
+    "filename": "p-034_m_e.wav",
+    "kana": "め",
+    "target_label": "m_e",
+    "sha256": {
+      "adult_male": "5022221f1ca7c290098eb68666d5086da03e9fa90b8667db385f7990e11ee99b",
+      "adult_female": "8142f6325965773906dcd99188b6271fbcb362cb25b9200001fac31a7e7cbffd"
+    }
+  },
+  {
+    "filename": "p-035_m_o.wav",
+    "kana": "も",
+    "target_label": "m_o",
+    "sha256": {
+      "adult_male": "d70a45d5a2577e53cab9fc4b1f669f19ef3f686131da8eb095e0b1457e019614",
+      "adult_female": "8154777487d7219f29aa06a31bd340d6f0f2529c327e63c23ec8beea6bd8a1b5"
+    }
+  },
+  {
+    "filename": "p-036_y_a.wav",
+    "kana": "や",
+    "target_label": "y_a",
+    "sha256": {
+      "adult_male": "d2c8b94c39aedcdc641d4fb2668ff745df0c1b6448e9cab36be92cc365c47046",
+      "adult_female": "13b0ae76c1d461d38a6328158b6f26ccac58d52a519150103ba7d074dc609443"
+    }
+  },
+  {
+    "filename": "p-037_y_u.wav",
+    "kana": "ゆ",
+    "target_label": "y_u",
+    "sha256": {
+      "adult_male": "08b03b6f3211b6bf59c9fce5be329fb64cae741db2f23b017c4f19a7686d2085",
+      "adult_female": "f2bbaf63d62e0e41f53efb695171be9c8fcf5df47c0197eeb2cbb5328b9675d6"
+    }
+  },
+  {
+    "filename": "p-038_y_o.wav",
+    "kana": "よ",
+    "target_label": "y_o",
+    "sha256": {
+      "adult_male": "dfff909fa36387cf147cbbea560e0a559bf96a11b6ea6989d9e46bac8d7fc6d6",
+      "adult_female": "4fc77e60b8661477935b072af58df781eb6ae9dc2fc57329aa6a8f5e5629463b"
+    }
+  },
+  {
+    "filename": "p-039_r_a.wav",
+    "kana": "ら",
+    "target_label": "r_a",
+    "sha256": {
+      "adult_male": "76754416880049337be51fed41ff324482d71ef3c4b49cf37cd7e5abe804fd01",
+      "adult_female": "747eced976f59fb4ff58d5f726b86ddb2559183f0c5a8f5a6b5547e56cb7d22b"
+    }
+  },
+  {
+    "filename": "p-040_r_i.wav",
+    "kana": "り",
+    "target_label": "r_i",
+    "sha256": {
+      "adult_male": "b9402ba679227ab822f8527fa759344cd084a93ca7dff260e15f05b2b674fa34",
+      "adult_female": "aec6e6ab7497c547af149b3b5a88bd5f286ccf4bc30403b54c213797480e3134"
+    }
+  },
+  {
+    "filename": "p-041_r_u.wav",
+    "kana": "る",
+    "target_label": "r_u",
+    "sha256": {
+      "adult_male": "499954a13523fde071db9e961586a8a7d2777c066ce8c540b5703aaf351141ab",
+      "adult_female": "c06087951ffeea9ed5049872eddf2cc6318c4cbee579f08fddda80da718477f7"
+    }
+  },
+  {
+    "filename": "p-042_r_e.wav",
+    "kana": "れ",
+    "target_label": "r_e",
+    "sha256": {
+      "adult_male": "18ecbe6097533096cebc703bf2984cbed45918f58ccdcd66f124768248b1d6ee",
+      "adult_female": "5463475e77f18534aea226d2b204b9404b0281ad8d202094ccdbbf72179477a6"
+    }
+  },
+  {
+    "filename": "p-043_r_o.wav",
+    "kana": "ろ",
+    "target_label": "r_o",
+    "sha256": {
+      "adult_male": "c585bf7dc5c81552085d92df58a7bbffedf503dc04567b51fb7f63f8005b8f31",
+      "adult_female": "226728f2d1bb042648d716d6741a8550896083877788683ed34357299525b45f"
+    }
+  },
+  {
+    "filename": "p-044_w_a.wav",
+    "kana": "わ",
+    "target_label": "w_a",
+    "sha256": {
+      "adult_male": "7bd5a3b77c292c35484dd6808c6ab36485dcab9f204135d57368ea390bfb383d",
+      "adult_female": "45b23502311f11900b99e3111d89101962850df9ca88a369a901aa325a22d42a"
+    }
+  },
+  {
+    "filename": "p-045_w_o.wav",
+    "kana": "を",
+    "target_label": "o",
+    "sha256": {
+      "adult_male": "a317487cf94ea5c0a4c860d934d6b5394610743423b622ff4b49df1619733396",
+      "adult_female": "601bf869ac69e8a9189377be46d16131d19fbf391958c64dce737a7c880c5a4b"
+    }
+  },
+  {
+    "filename": "p-046_N.wav",
+    "kana": "ん",
+    "target_label": "n",
+    "sha256": {
+      "adult_male": "c7784a0cb0868dd3e125220e0cb2c969b54843d8c8c499aa17d2f79cc97763e9",
+      "adult_female": "66f168d73dd6831e15a849c7e14b5c919892312da40190c8521852a8e1d2956c"
+    }
+  },
+  {
+    "filename": "p-047_g_a.wav",
+    "kana": "が",
+    "target_label": "g_a",
+    "sha256": {
+      "adult_male": "33b13e2b4645a56a1a170ac36aceaec9fe79b1a91c63f7c20330adca4253db9a",
+      "adult_female": "f557a828894b1c33b91230d1455719a39820560aa75b02c181bdf603dbb16a1a"
+    }
+  },
+  {
+    "filename": "p-048_g_i.wav",
+    "kana": "ぎ",
+    "target_label": "g_i",
+    "sha256": {
+      "adult_male": "931ca1bca85bfdf7fd95b6a984c657f545b86c42a34d10babc008649cd567976",
+      "adult_female": "4fa053720975fa8bf5102cdced395e48036b00cd3dbc5a673b34aeb5fac8c401"
+    }
+  },
+  {
+    "filename": "p-049_g_u.wav",
+    "kana": "ぐ",
+    "target_label": "g_u",
+    "sha256": {
+      "adult_male": "28d0cdb1803b69f574492dba02537f363ffe5204ea4f4f76d2492daaed5f4781",
+      "adult_female": "2dffb5f110b9d38194a9e082d6c5606ee485f3f944b0ee0717ee8b0c9780ea83"
+    }
+  },
+  {
+    "filename": "p-050_g_e.wav",
+    "kana": "げ",
+    "target_label": "g_e",
+    "sha256": {
+      "adult_male": "f6b0a51819c6324a4b838e0b5b220060a0d3b6ebcca6da485d8897e90058bb52",
+      "adult_female": "2757de2b3fd14f19854012b0448efefb13f2592c8dedc72b1006b9a467a2f62d"
+    }
+  },
+  {
+    "filename": "p-051_g_o.wav",
+    "kana": "ご",
+    "target_label": "g_o",
+    "sha256": {
+      "adult_male": "9056c40e1c3f5573488fae4ee160257c3cd3e1c40c395c71f0dcf3ecf4b2785f",
+      "adult_female": "6a89daf84cd576c86c8cbd15487debe9d8ed8fc0e0aaaa933983761f0b904f03"
+    }
+  },
+  {
+    "filename": "p-052_z_a.wav",
+    "kana": "ざ",
+    "target_label": "z_a",
+    "sha256": {
+      "adult_male": "451d30eceb7fc600d10efadd7eb5b93560758c8e54b8613ea304fcb38e230ca6",
+      "adult_female": "14efb17004c069eec6b17cf9540258884a149541ff37cbf85848cecc86c53a3b"
+    }
+  },
+  {
+    "filename": "p-053_j_i.wav",
+    "kana": "じ",
+    "target_label": "j_i",
+    "sha256": {
+      "adult_male": "89f70e1a362cb26e7a43a0a241bef1eda4348255102df071cab70f76149e9b4b",
+      "adult_female": "c51ad844baafefb6862b4768840e041ca2210961e1dedb1996780273a82881b3"
+    }
+  },
+  {
+    "filename": "p-054_z_u.wav",
+    "kana": "ず",
+    "target_label": "z_u",
+    "sha256": {
+      "adult_male": "e56304426f68dd96053ec8892a7f5cde3644a9ef957d7e44a3b70ba7ae34951d",
+      "adult_female": "0f606ef149fee57ac619cf9ae6949f1deafbe5a5211b832c27032be7fc4bc0ed"
+    }
+  },
+  {
+    "filename": "p-055_z_e.wav",
+    "kana": "ぜ",
+    "target_label": "z_e",
+    "sha256": {
+      "adult_male": "41603e10453849d8d48065a76d8bd1025b47a14193ed6131322fe3f66a8d4bcb",
+      "adult_female": "2da9735b4e1ac60f5f8aaa06b7c200cd7fe712c90894bc3deae9743b42447082"
+    }
+  },
+  {
+    "filename": "p-056_z_o.wav",
+    "kana": "ぞ",
+    "target_label": "z_o",
+    "sha256": {
+      "adult_male": "0433c03d1ad13468fb03a0821c0c9374be64fb944cdbf56992d428fd3b540b45",
+      "adult_female": "0a8e2bfdbce84f831628e1195b906e8e29bdc66853fabcc0a667a745c8cffcf4"
+    }
+  },
+  {
+    "filename": "p-057_d_a.wav",
+    "kana": "だ",
+    "target_label": "d_a",
+    "sha256": {
+      "adult_male": "14e9904f39f09bb423cd86fa0c8f3763f15a0f17918d1764a0688303b8a3fcf0",
+      "adult_female": "ef57088ba092be4566e73b8a4043576003ae982d654bdc85ab2db8ef80faed8b"
+    }
+  },
+  {
+    "filename": "p-058_j_i.wav",
+    "kana": "ぢ",
+    "target_label": "j_i",
+    "sha256": {
+      "adult_male": "212cfd948c654dcc0bae9be1ed2572dab76ea3b69dbe6e11bcdc7801abeaca83",
+      "adult_female": "864a638158be6e53e5c169fe7e0d3e67e4b05e737d7edde3ec52d8b9b6dd121d"
+    }
+  },
+  {
+    "filename": "p-059_z_u.wav",
+    "kana": "づ",
+    "target_label": "z_u",
+    "sha256": {
+      "adult_male": "f395858e070b757002ca373eba47c1ed3da20a22257278a178734ac4c76819a8",
+      "adult_female": "ae34d30575823b67b0ef859537979e6e9220118f7c060aa18d163f898aa379e8"
+    }
+  },
+  {
+    "filename": "p-060_d_e.wav",
+    "kana": "で",
+    "target_label": "d_e",
+    "sha256": {
+      "adult_male": "565e51f7664509449467b1888073e5dad69545ad4dd06f66b66b1e33fc7b910f",
+      "adult_female": "a4c3a4c652dabe71bc21635953f60ea7509a5a53901e3a0ed78001d89778255a"
+    }
+  },
+  {
+    "filename": "p-061_d_o.wav",
+    "kana": "ど",
+    "target_label": "d_o",
+    "sha256": {
+      "adult_male": "052312296a5f50b5cd38582e06935e3e905833c07f11591419adef87233a25ef",
+      "adult_female": "54631f1ecd174affdb6990aa6d3b7e33cf4e5120bfdafab282678076b221b71f"
+    }
+  },
+  {
+    "filename": "p-062_b_a.wav",
+    "kana": "ば",
+    "target_label": "b_a",
+    "sha256": {
+      "adult_male": "07f6da499e95d2f7f8968babc7583477b73a88c5ac7fea108790c8aa50c75fcd",
+      "adult_female": "68376dd9c9783a789cd659f2e0164b97418e5453b84ea7feb106028f9dce2746"
+    }
+  },
+  {
+    "filename": "p-063_b_i.wav",
+    "kana": "び",
+    "target_label": "b_i",
+    "sha256": {
+      "adult_male": "8b0867e580def178b9f0ad67f3c701be28f5a9a98f6fd745226582c417b37bf7",
+      "adult_female": "5d66067be43e66b2e21630a00398cb5b17eaa5121cc44c332eff4324abb8eef4"
+    }
+  },
+  {
+    "filename": "p-064_b_u.wav",
+    "kana": "ぶ",
+    "target_label": "b_u",
+    "sha256": {
+      "adult_male": "01e1738dfd22fdebf392478b7a3f49ec943191549b3010ad153373e6caa6752c",
+      "adult_female": "82dad705e15a40cb7834b835741cdc1b418b1cd0591865a85068da24ad4f37a8"
+    }
+  },
+  {
+    "filename": "p-065_b_e.wav",
+    "kana": "べ",
+    "target_label": "b_e",
+    "sha256": {
+      "adult_male": "e57a7ce6bfb9d99ba7d2e63819d73d40122a0ad1f4c2f3cce2e415e401dc1c7e",
+      "adult_female": "30379060d13b00300d725efa34f670bf4b5d6a032b889a878173a35f29394cb8"
+    }
+  },
+  {
+    "filename": "p-066_b_o.wav",
+    "kana": "ぼ",
+    "target_label": "b_o",
+    "sha256": {
+      "adult_male": "4150a1352e54db207119e641e49e4da26bbbfe5550235f1694c49f581810b28a",
+      "adult_female": "ff3e422b99f651c7abec8d34f60d68af399a4e1105642474b79c72d433165d78"
+    }
+  },
+  {
+    "filename": "p-067_p_a.wav",
+    "kana": "ぱ",
+    "target_label": "p_a",
+    "sha256": {
+      "adult_male": "7596f42627c9acd6bb2002379a832ab1e5494214c1cd91a0ebbd1a0fad35bd7b",
+      "adult_female": "d8325a6a27af9ea51b4d5528348d04b748bb7795d0ab3fdec6a13973d72631c3"
+    }
+  },
+  {
+    "filename": "p-068_p_i.wav",
+    "kana": "ぴ",
+    "target_label": "p_i",
+    "sha256": {
+      "adult_male": "15ab505a3ed14d951f60e5b879a307529899a172aa48c6e09017c7ac27e786ee",
+      "adult_female": "5bd8afaa7e5e0dda7890e3b6ac19c9699b598b00a7a1b66b69f6505baaa6227c"
+    }
+  },
+  {
+    "filename": "p-069_p_u.wav",
+    "kana": "ぷ",
+    "target_label": "p_u",
+    "sha256": {
+      "adult_male": "347c7d2081c9ace37ad24fd515eeb93af60c488fbf05858a2fa48378d9e384b2",
+      "adult_female": "dc9e6a440c6244ae8ed2e07a7a36d7010f77271c1cf855233e3e0091a3143c3d"
+    }
+  },
+  {
+    "filename": "p-070_p_e.wav",
+    "kana": "ぺ",
+    "target_label": "p_e",
+    "sha256": {
+      "adult_male": "a1501a24409a50169dc82a3bc980b04389b9cba147429a4a1115b643e63960b2",
+      "adult_female": "21cc9052cf0b1ba228754303e5f03988e563148c31517c231a60fc1340c76cae"
+    }
+  },
+  {
+    "filename": "p-071_p_o.wav",
+    "kana": "ぽ",
+    "target_label": "p_o",
+    "sha256": {
+      "adult_male": "70f053b4485f749bb3370cd9b0be6c3d19ebc43cf31ff0dfd225cd9dae434181",
+      "adult_female": "83bfbbfb076cd40cf0b358246697862296c02658855c1b8a0f24fd10359af0e0"
+    }
+  },
+  {
+    "filename": "p-072_ky_a.wav",
+    "kana": "きゃ",
+    "target_label": "ky_a",
+    "sha256": {
+      "adult_male": "bcfa9e4692511bfa1e0a6e312d4cdc32d9d846065aecece392d823d398defe1f",
+      "adult_female": "a2ed567e1adc8ff1ed79f3a003f402c0489697855f659c24c208e0cd09b01ae9"
+    }
+  },
+  {
+    "filename": "p-073_ky_u.wav",
+    "kana": "きゅ",
+    "target_label": "ky_u",
+    "sha256": {
+      "adult_male": "d8d422c245a7473e24fa6e885fd581c5c9d9c8a8e33fbc27ea3327f18eab0660",
+      "adult_female": "421993a9a7f3b2231482300e13ef59874ac8b607e16e434c6cbba113f4c8df61"
+    }
+  },
+  {
+    "filename": "p-074_ky_o.wav",
+    "kana": "きょ",
+    "target_label": "ky_o",
+    "sha256": {
+      "adult_male": "1e610e71bf9ad2f7ec303a840c5392082a692e3235d8c5ce6c5d1f4e23211f04",
+      "adult_female": "d1f8e01125d209642d6f9f50be147a419d6ff1179f3d777c85dde13613bdba14"
+    }
+  },
+  {
+    "filename": "p-075_gy_a.wav",
+    "kana": "ぎゃ",
+    "target_label": "gy_a",
+    "sha256": {
+      "adult_male": "cf584795769b7074d52d57e4ff5d9a99d01b6bd0e42a33e5539fa05ae3e6d720",
+      "adult_female": "28b7aa5ec9a969faf4ad75f0567f60cdebef1e4fb47fd5031a21cc0f717dd4c6"
+    }
+  },
+  {
+    "filename": "p-076_gy_u.wav",
+    "kana": "ぎゅ",
+    "target_label": "gy_u",
+    "sha256": {
+      "adult_male": "fa472b2e042594505c325cfecf4682050fb1367e95c0cfa3c5c350a4f0d57761",
+      "adult_female": "67c116fdcede3da24160a06dbcfc32e79484c9240b60cd2fe6adef470c20eefe"
+    }
+  },
+  {
+    "filename": "p-077_gy_o.wav",
+    "kana": "ぎょ",
+    "target_label": "gy_o",
+    "sha256": {
+      "adult_male": "8075c960344778d7c1de860a9538f5a25ba34b762dc7238cc8141b7dcbe1f97a",
+      "adult_female": "e57865ee4a8675390cf7afdafcf620e7960a92b8e36116ba6d1402ca8b0ae848"
+    }
+  },
+  {
+    "filename": "p-078_sh_a.wav",
+    "kana": "しゃ",
+    "target_label": "sh_a",
+    "sha256": {
+      "adult_male": "a98f1619bf9f38ec96df779758a48c45ccec7867874735616dbe68b62cf9b960",
+      "adult_female": "60d66396faa19d2d21c43dab9192df11fda877f05d3ac384f3544c7e87b9f426"
+    }
+  },
+  {
+    "filename": "p-079_sh_u.wav",
+    "kana": "しゅ",
+    "target_label": "sh_u",
+    "sha256": {
+      "adult_male": "66a4a2cf4a3b8eee699e8f968410f15a426185f4f4ad14b4783ae8369980cdd8",
+      "adult_female": "5586f46865790aad9045b12671f5ecc83ae37213bb001494ba4541fc4fdce78e"
+    }
+  },
+  {
+    "filename": "p-080_sh_o.wav",
+    "kana": "しょ",
+    "target_label": "sh_o",
+    "sha256": {
+      "adult_male": "30a10b02fd5b3db93a5df81d2a797e0f321b0d7fefc7e38f54f2c5e2d00ddbc5",
+      "adult_female": "62de69587c95356977c7ff2e67485a6b580770fa9dfd74f4eecc372f4af270f2"
+    }
+  },
+  {
+    "filename": "p-081_j_a.wav",
+    "kana": "じゃ",
+    "target_label": "j_a",
+    "sha256": {
+      "adult_male": "70cf815073842a0252c8a81aba85663eed9b4fcfc40a0b6b89254d9424c42110",
+      "adult_female": "1f0190234226ff98f346b6791ac6ab664c116b6365b7a6b3c4b84eef486a0e13"
+    }
+  },
+  {
+    "filename": "p-082_j_u.wav",
+    "kana": "じゅ",
+    "target_label": "j_u",
+    "sha256": {
+      "adult_male": "0586383cbcf3de28a5cecd02d8a16611e7d278df5f3f51e78c23d1c735be48dc",
+      "adult_female": "2e4e9d599d9dfb8cd19c7f699f2a703ed3fe06678b447c28169f26f0bd974b33"
+    }
+  },
+  {
+    "filename": "p-083_j_o.wav",
+    "kana": "じょ",
+    "target_label": "j_o",
+    "sha256": {
+      "adult_male": "105c6a0597c60190935cbfe17ea869d3f4e120dffd993a6261dd5a91b3fc5b11",
+      "adult_female": "a88b7a228d8e0fb862b3917159f4620ae2ecc0968f7d7587621e8032ac851a13"
+    }
+  },
+  {
+    "filename": "p-084_ch_a.wav",
+    "kana": "ちゃ",
+    "target_label": "ch_a",
+    "sha256": {
+      "adult_male": "7085af3766da3def869b14aa6905d62e00833481afe610cb34dd5035318d8ccf",
+      "adult_female": "117da57579501c88e334d1e9538db8292c465f0281d2d6ea42138cc22822cd54"
+    }
+  },
+  {
+    "filename": "p-085_ch_u.wav",
+    "kana": "ちゅ",
+    "target_label": "ch_u",
+    "sha256": {
+      "adult_male": "3155373781d67ac185a3447c3d94e0a5627cb5049b7019ff77a3f04c393ae6c9",
+      "adult_female": "abc53eda37c54b9d14eb7e38edddd2adb1bc67a4d2c4ec4ce692d9b6ec847c78"
+    }
+  },
+  {
+    "filename": "p-086_ch_o.wav",
+    "kana": "ちょ",
+    "target_label": "ch_o",
+    "sha256": {
+      "adult_male": "d14fafb0203f77d11f260c595154cc61beac284911b31d6ba300fec90bdb12c6",
+      "adult_female": "df44997d1cab0f5f4e79d6eccef227bf1e6fb13d78eea00ec6161ed562e06c90"
+    }
+  },
+  {
+    "filename": "p-087_ny_a.wav",
+    "kana": "にゃ",
+    "target_label": "ny_a",
+    "sha256": {
+      "adult_male": "e081b5de165831eb6715763215e947fe8c5e108d3308805ed29dfa9b2bdff2d8",
+      "adult_female": "f25f5e811fcf4e56c13e0dd8c04b15f309dba628798eb109619b1fcfd1b52850"
+    }
+  },
+  {
+    "filename": "p-088_ny_u.wav",
+    "kana": "にゅ",
+    "target_label": "ny_u",
+    "sha256": {
+      "adult_male": "52b11be2edb7fc3326f3b5455c35b06bc17a29fe7a0830dc7c373aa709d91384",
+      "adult_female": "dab8555a4508b0d3e9e062ad6b54950554c7ae56433877d2324bedc67900ec44"
+    }
+  },
+  {
+    "filename": "p-089_ny_o.wav",
+    "kana": "にょ",
+    "target_label": "ny_o",
+    "sha256": {
+      "adult_male": "ea8c623a2c65722ff742f3b1493209ca2b44af3fb267202f2e0a3b5d9398ed89",
+      "adult_female": "f2ed1bf746bd7b7f5079beb094a89debabbdbbe4574056c1ab9ec5afab97384c"
+    }
+  },
+  {
+    "filename": "p-090_hy_a.wav",
+    "kana": "ひゃ",
+    "target_label": "hy_a",
+    "sha256": {
+      "adult_male": "d8ea241db17ac83bdb13355a6521c2baab25c11808580878868a3ab6833bc0d2",
+      "adult_female": "eef09b6e74636c3f0677598de3515cbbb594a503ede94a387791c18b9d192ae7"
+    }
+  },
+  {
+    "filename": "p-091_hy_u.wav",
+    "kana": "ひゅ",
+    "target_label": "hy_u",
+    "sha256": {
+      "adult_male": "cd0ecd43ff9882cf1acfed7c7fa00fea52be433115efbe3c9b59a1cf21df71b1",
+      "adult_female": "f9f5e1e0e4235f3b0ca0aad096906cba68abae0798a47d03ffe0a0d46ad019aa"
+    }
+  },
+  {
+    "filename": "p-092_hy_o.wav",
+    "kana": "ひょ",
+    "target_label": "hy_o",
+    "sha256": {
+      "adult_male": "85ca67c2a63370c31fc9c7cf795b3517609ef83b0e029954adb8c593bd4991cf",
+      "adult_female": "fc9f5762f3548ebea286a86a731ca835eed6c92a408c238d6961748197be0482"
+    }
+  },
+  {
+    "filename": "p-093_by_a.wav",
+    "kana": "びゃ",
+    "target_label": "by_a",
+    "sha256": {
+      "adult_male": "6f277aa18f2ad7d0374a2cd1b0b3924084b4666da66904edd9016ff28b6a6255",
+      "adult_female": "20df5da5ce23b62e7b7e7a764af50392fc7a66f0c048e3978b679127c9a3f894"
+    }
+  },
+  {
+    "filename": "p-094_by_u.wav",
+    "kana": "びゅ",
+    "target_label": "by_u",
+    "sha256": {
+      "adult_male": "ceec77a418c7cf512a14cf215cb7a2c621f9f1f797d1bf366c79bc671a45a1d7",
+      "adult_female": "101553639502f799becdeabfaefe1e74de95f88904dc3f90591d29040affb081"
+    }
+  },
+  {
+    "filename": "p-095_by_o.wav",
+    "kana": "びょ",
+    "target_label": "by_o",
+    "sha256": {
+      "adult_male": "79f2a890f8debfa5e365487f74e7e01273a66e43000c5be67f3424a8ce17e3b7",
+      "adult_female": "411126ab9ff330bce2f0a76a655aba68cc907032acf1c926bba4cfb5f878107f"
+    }
+  },
+  {
+    "filename": "p-096_py_a.wav",
+    "kana": "ぴゃ",
+    "target_label": "py_a",
+    "sha256": {
+      "adult_male": "aae1e7969e3cf0c97568e574dae746f21acfbb07ee11798fb991cb9ead400820",
+      "adult_female": "cf495ff0c63d4d68998654e9c3227c0103626d5f3b76cddc951cce4683927b9a"
+    }
+  },
+  {
+    "filename": "p-097_py_u.wav",
+    "kana": "ぴゅ",
+    "target_label": "py_u",
+    "sha256": {
+      "adult_male": "44d785e2d67de87ffeacb1c8f270a95c8131a0a0261fea0aaf6743156601f539",
+      "adult_female": "179019c543786c164904392fdb9babc9bf524a2d73585c326a4de304be7634fa"
+    }
+  },
+  {
+    "filename": "p-098_py_o.wav",
+    "kana": "ぴょ",
+    "target_label": "py_o",
+    "sha256": {
+      "adult_male": "4e817a34515a6521ef0ccb38836d219b891ab5663b7f79a28ca0fa040644635e",
+      "adult_female": "28bcaa3cb51870788c3dd52f9eb00242c1fcb982f854e41237cdd11466bc1a9c"
+    }
+  },
+  {
+    "filename": "p-099_my_a.wav",
+    "kana": "みゃ",
+    "target_label": "my_a",
+    "sha256": {
+      "adult_male": "ed0396418f47da18d875b7a5d3746123ad0e08b8e720da8a43c2e07dcc4f25ca",
+      "adult_female": "23f79de4cf71e4d304dcdae48263f41c7ad60d2603b2689733a7f0b08f3c7e94"
+    }
+  },
+  {
+    "filename": "p-100_my_u.wav",
+    "kana": "みゅ",
+    "target_label": "my_u",
+    "sha256": {
+      "adult_male": "da586f17697f1f362f9bdf2dcc9f5c65759cf920b1cd2adceba0216bf61cd861",
+      "adult_female": "3de95809cb2c48891ce36cdc7d6b3adc57814ce73677610e556a5702f24ab0d0"
+    }
+  },
+  {
+    "filename": "p-101_my_o.wav",
+    "kana": "みょ",
+    "target_label": "my_o",
+    "sha256": {
+      "adult_male": "f3f487e1b9ba6e63219a0406640334e6416708f205dc828ca0bc17a4e5077bd5",
+      "adult_female": "66c396b16687bc18803f395320c683375cbec98025206d234445fa4c2fe05c3c"
+    }
+  },
+  {
+    "filename": "p-102_ry_a.wav",
+    "kana": "りゃ",
+    "target_label": "ry_a",
+    "sha256": {
+      "adult_male": "3a46e71b166be741f349273a73f27c752b670b04c25bd61c1f8cd37b841cc8bd",
+      "adult_female": "aeb4ad5707b1d3d291b4527134f55025ed6098fbe9048f85aaf0cbbb9a7a814f"
+    }
+  },
+  {
+    "filename": "p-103_ry_u.wav",
+    "kana": "りゅ",
+    "target_label": "ry_u",
+    "sha256": {
+      "adult_male": "1f6c290f9570eeeb00429fc78473aac0c2ede43d8f98a28c5e491ab6e93bc6f6",
+      "adult_female": "bbda2ecdee9b374bb4a67f17b44bb9ff204c4ba5e285b3029554120c3ec6a01b"
+    }
+  },
+  {
+    "filename": "p-104_ry_o.wav",
+    "kana": "りょ",
+    "target_label": "ry_o",
+    "sha256": {
+      "adult_male": "71deeac1497ffa7efb4a337646d66d4b167a3cb296e937c2f38aad37be63dc01",
+      "adult_female": "7f2040554cc8770ec1e229c269357783949bfb0b041fbaa9a94394753e03f48c"
+    }
+  }
+]
