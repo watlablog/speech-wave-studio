@@ -6,7 +6,7 @@ import sys
 
 import numpy as np
 import pyqtgraph as pg
-from PySide6.QtCore import QProcess, Qt, Slot
+from PySide6.QtCore import QPointF, QProcess, Qt, Slot
 from PySide6.QtGui import QColor, QPalette
 from PySide6.QtWidgets import (QApplication, QFileDialog, QFrame, QHBoxLayout,
                                QLabel, QLineEdit, QMainWindow, QPushButton, QVBoxLayout,
@@ -36,6 +36,35 @@ QPushButton:disabled, QPushButton#align:disabled { background: #26313a; color: #
 """
 
 
+class RangeCursor(pg.InfiniteLine):
+    def __init__(self, color, hover_color, handle_fraction):
+        super().__init__(pos=0, angle=90, movable=False, pen=pg.mkPen(color, width=2),
+                         hoverPen=pg.mkPen(hover_color, width=3),
+                         markers=[("o", handle_fraction, 9)])
+        self.handle_fraction = handle_fraction
+        self.partner = None
+        self.setZValue(10)
+
+    def on_partner_handle(self, scene_pos):
+        if self.partner is None or not self.partner.isVisible():
+            return False
+        rect = self.partner.boundingRect()
+        along = rect.left() + self.partner.handle_fraction * rect.width()
+        center = self.partner.mapToScene(QPointF(along, 0))
+        return abs(scene_pos.x() - center.x()) <= 7 and abs(scene_pos.y() - center.y()) <= 9
+
+    def hoverEvent(self, event):
+        if not event.isExit() and self.on_partner_handle(event.scenePos()):
+            self.setMouseHover(False)
+            return
+        super().hoverEvent(event)
+
+    def mouseDragEvent(self, event):
+        if event.isStart() and self.on_partner_handle(event.buttonDownScenePos()):
+            return
+        super().mouseDragEvent(event)
+
+
 class Waveform(pg.PlotWidget):
     def __init__(self):
         super().__init__(background="#111923")
@@ -51,12 +80,13 @@ class Waveform(pg.PlotWidget):
         self.showGrid(x=True, y=True, alpha=0.13)
         self.curve = self.plot(pen=pg.mkPen("#7ddac4", width=1), clipToView=True,
                                autoDownsample=True, downsampleMethod="peak")
-        self.playhead = pg.InfiniteLine(pos=0, angle=90, movable=False,
-                                        pen=pg.mkPen("#ffda44", width=2),
-                                        hoverPen=pg.mkPen("#ffe775", width=3),
-                                        markers=[("o", 0.96, 8)])
-        self.playhead.setZValue(10)
+        self.playhead = RangeCursor("#ffda44", "#ffe775", 0.96)
+        self.end_cursor = RangeCursor("#ff5968", "#ff8b96", 0.04)
+        self.playhead.partner = self.end_cursor
+        self.end_cursor.partner = self.playhead
+        self.end_cursor.hide()
         self.addItem(self.playhead, ignoreBounds=True)
+        self.addItem(self.end_cursor, ignoreBounds=True)
         self.overlays = []
         self.label_y = 1.0
         self.setYRange(-1, 1.25, padding=0)
@@ -126,10 +156,11 @@ class Window(QMainWindow):
         details.addWidget(self.meta)
         plot_layout.addLayout(details)
         self.wave = Waveform()
-        self.play_button = PlaybackButton(self.wave.playhead)
+        self.play_button = PlaybackButton(self.wave.playhead, self.wave.end_cursor)
         self.play_button.error.connect(lambda text: self.message(text, error=True))
         details.addWidget(self.play_button)
-        self.wave.setToolTip("黄色の線をドラッグして再生位置を変更。波形をドラッグして移動、スクロールで拡大・縮小")
+        self.wave.setToolTip("黄色は再生開始、赤は再生終了。線が近いときは上の黄・下の赤のつまみで調整。"
+                             "波形をドラッグして移動、スクロールで拡大・縮小")
         plot_layout.addWidget(self.wave)
         layout.addWidget(panel, stretch=1)
 
@@ -183,7 +214,7 @@ class Window(QMainWindow):
         self.file_label.setText(path.name)
         self.meta.setText(f"{audio.rate:,} Hz   ·   {audio.channels} ch   ·   {audio.duration:.3f} 秒")
         self.wave.set_audio(audio)
-        self.play_button.load(path, audio.duration)
+        self.play_button.load(path, audio.rate, len(audio.samples))
         self.run_button.setEnabled(True)
         self.reading.setFocus()
 
@@ -237,7 +268,7 @@ class Window(QMainWindow):
             self.message("解析を完了できませんでした。セットアップと入力内容を確認してください。", error=True)
 
     def closeEvent(self, event):
-        self.play_button.release_player()
+        self.play_button.shutdown()
         for job in self.findChildren(QProcess):
             if job.state() != QProcess.ProcessState.NotRunning:
                 job.kill()
