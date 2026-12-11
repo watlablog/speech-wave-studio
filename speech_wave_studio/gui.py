@@ -13,6 +13,7 @@ from PySide6.QtWidgets import (QApplication, QFileDialog, QFrame, QHBoxLayout,
                                QWidget)
 
 from .core import Audio, InputError, MORA, ROOT, phonemes, read_wav
+from .playback import PlaybackButton
 
 
 APP_NAME = "Speech Wave Studio"
@@ -50,6 +51,12 @@ class Waveform(pg.PlotWidget):
         self.showGrid(x=True, y=True, alpha=0.13)
         self.curve = self.plot(pen=pg.mkPen("#7ddac4", width=1), clipToView=True,
                                autoDownsample=True, downsampleMethod="peak")
+        self.playhead = pg.InfiniteLine(pos=0, angle=90, movable=False,
+                                        pen=pg.mkPen("#ffda44", width=2),
+                                        hoverPen=pg.mkPen("#ffe775", width=3),
+                                        markers=[("o", 0.96, 8)])
+        self.playhead.setZValue(10)
+        self.addItem(self.playhead, ignoreBounds=True)
         self.overlays = []
         self.label_y = 1.0
         self.setYRange(-1, 1.25, padding=0)
@@ -119,7 +126,10 @@ class Window(QMainWindow):
         details.addWidget(self.meta)
         plot_layout.addLayout(details)
         self.wave = Waveform()
-        self.wave.setToolTip("スクロールで横方向に拡大・縮小、ドラッグで移動")
+        self.play_button = PlaybackButton(self.wave.playhead)
+        self.play_button.error.connect(lambda text: self.message(text, error=True))
+        details.addWidget(self.play_button)
+        self.wave.setToolTip("黄色の線をドラッグして再生位置を変更。波形をドラッグして移動、スクロールで拡大・縮小")
         plot_layout.addWidget(self.wave)
         layout.addWidget(panel, stretch=1)
 
@@ -173,6 +183,7 @@ class Window(QMainWindow):
         self.file_label.setText(path.name)
         self.meta.setText(f"{audio.rate:,} Hz   ·   {audio.channels} ch   ·   {audio.duration:.3f} 秒")
         self.wave.set_audio(audio)
+        self.play_button.load(path, audio.duration)
         self.run_button.setEnabled(True)
         self.reading.setFocus()
 
@@ -226,6 +237,7 @@ class Window(QMainWindow):
             self.message("解析を完了できませんでした。セットアップと入力内容を確認してください。", error=True)
 
     def closeEvent(self, event):
+        self.play_button.release_player()
         for job in self.findChildren(QProcess):
             if job.state() != QProcess.ProcessState.NotRunning:
                 job.kill()
