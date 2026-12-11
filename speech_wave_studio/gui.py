@@ -15,6 +15,7 @@ from PySide6.QtWidgets import (QApplication, QFileDialog, QFrame, QHBoxLayout,
 from .core import Audio, InputError, MORA, ROOT, phonemes, read_wav
 
 
+APP_NAME = "Speech Wave Studio"
 STYLE = """
 QMainWindow, QWidget#root { background: #10151d; color: #e5edf2; }
 QLabel { color: #e5edf2; }
@@ -88,7 +89,7 @@ class Window(QMainWindow):
         self.audio: Audio | None = None
         self.directory = MORA
         self.job: QProcess | None = None
-        self.setWindowTitle("Speech Alignment Viewer")
+        self.setWindowTitle(APP_NAME)
         self.resize(980, 580)
         self.setMinimumSize(620, 420)
         root = QWidget(objectName="root")
@@ -98,7 +99,7 @@ class Window(QMainWindow):
         layout.setSpacing(14)
 
         bar = QHBoxLayout()
-        bar.addWidget(QLabel("Speech Alignment Viewer", objectName="title"))
+        bar.addWidget(QLabel(APP_NAME, objectName="title"))
         bar.addStretch()
         opener = QPushButton("WAVを開く…")
         opener.setShortcut("Ctrl+O")
@@ -191,7 +192,7 @@ class Window(QMainWindow):
         job.errorOccurred.connect(self.process_error)
         self.message("アライメント中…")
         self.run_button.setEnabled(False)
-        job.start(sys.executable, ["-m", "alignment_viewer.worker"])
+        job.start(sys.executable, ["-m", "speech_wave_studio.worker"])
         header = json.dumps({"rate": self.audio.rate, "tokens": tokens}) + "\n"
         job.write(header.encode("utf-8"))
         job.write(self.audio.samples.astype("<f4", copy=False).tobytes())
@@ -234,6 +235,8 @@ class Window(QMainWindow):
 
 def main():
     app = QApplication(sys.argv)
+    app.setApplicationName(APP_NAME)
+    app.setApplicationDisplayName(APP_NAME)
     app.setStyle("Fusion")
     palette = app.palette()
     for role, color in {"Window": "#10151d", "WindowText": "#e5edf2", "Base": "#111923",

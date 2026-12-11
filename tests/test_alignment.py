@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 import soundfile as sf
 
-from alignment_viewer.core import InputError, MORA, align, load_aligner, phonemes, read_wav
+from speech_wave_studio.core import InputError, MORA, align, load_aligner, phonemes, read_wav
 
 
 class ReadingTests(unittest.TestCase):

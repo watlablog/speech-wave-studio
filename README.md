@@ -1,4 +1,4 @@
-# Speech Alignment Viewer
+# Speech Wave Studio
 
 WAVを開き、発音どおりのひらがなを入力して **Alignment** を押すと、音素が切り替わる時刻を波形上で確認できます。解析にはDWANGOのpydomino 1.2.1と音素遷移ONNXモデルを使用します。
 
@@ -8,7 +8,7 @@ WAVを開き、発音どおりのひらがなを入力して **Alignment** を�
 
 ```sh
 source .venv/bin/activate
-python -m alignment_viewer
+python -m speech_wave_studio
 ```
 
 新しくクローンした場合は先に `./scripts/setup.sh` を実行します。初回セットアップにはネットワーク、Git、Python 3.12、CMake 3.x、Xcode Command Line Toolsが必要です。依存パッケージは専用の `.venv/` に入り、以後はオフラインで起動できます。

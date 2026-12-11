@@ -12,8 +12,8 @@ from PySide6.QtCore import QCoreApplication
 from PySide6.QtTest import QTest
 from PySide6.QtWidgets import QApplication
 
-from alignment_viewer.core import MORA, ROOT
-from alignment_viewer.gui import Window
+from speech_wave_studio.core import MORA, ROOT
+from speech_wave_studio.gui import Window
 
 
 class GuiTests(unittest.TestCase):
@@ -42,7 +42,7 @@ class GuiTests(unittest.TestCase):
             for pattern, reading, expected in (("p-001_*", "あ", ["a"]), ("p-072_*", "きゃ", ["ky", "a"])):
                 with self.subTest(voice=voice, reading=reading):
                     wav = next((MORA / voice).glob(pattern))
-                    with patch("alignment_viewer.gui.QFileDialog.getOpenFileName", return_value=(str(wav), "")):
+                    with patch("speech_wave_studio.gui.QFileDialog.getOpenFileName", return_value=(str(wav), "")):
                         self.win.choose_wav()
                     self.win.reading.setText(reading)
                     self.win.run_button.click()
@@ -76,8 +76,8 @@ class GuiTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             # Reproduce a fresh checkout whose local model has not yet been installed.
             tmp = Path(directory)
-            shutil.copytree(ROOT / "alignment_viewer", tmp / "alignment_viewer")
-            with patch("alignment_viewer.gui.ROOT", tmp):
+            shutil.copytree(ROOT / "speech_wave_studio", tmp / "speech_wave_studio")
+            with patch("speech_wave_studio.gui.ROOT", tmp):
                 self.win.run_button.click()
                 self.complete("モデルがありません")
         self.assertEqual(self.win.wave.overlays, [])

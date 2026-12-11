@@ -23,7 +23,7 @@ mkdir -p models
 import hashlib
 import shutil
 from pathlib import Path
-from alignment_viewer.core import MODEL, MODEL_HASH, load_aligner
+from speech_wave_studio.core import MODEL, MODEL_HASH, load_aligner
 
 src = Path(".build/pydomino/onnx_model/phoneme_transition_model.onnx")
 if hashlib.sha256(src.read_bytes()).hexdigest() != MODEL_HASH:
@@ -33,5 +33,5 @@ if not MODEL.exists():
     shutil.copyfile(src, tmp)
     tmp.replace(MODEL)
 load_aligner()
-print("起動: .venv/bin/python -m alignment_viewer")
+print("起動: .venv/bin/python -m speech_wave_studio")
 PY
