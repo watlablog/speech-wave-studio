@@ -20,7 +20,7 @@ def main():
         except InputError as exc:
             result = {"error": str(exc)}
         except (ImportError, OSError):
-            result = {"error": "解析エンジンを起動できません。scripts/setup.sh を確認してください。"}
+            result = {"error": "Could not start the alignment engine. Check the installation with scripts/setup.sh."}
         json.dump(result, reply, ensure_ascii=False, allow_nan=False)
 
 

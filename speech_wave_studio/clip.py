@@ -21,9 +21,9 @@ class ClipWriter(QThread):
         try:
             self.directory = TemporaryDirectory(prefix="speech-wave-studio-")
             target = Path(self.directory.name) / "selection.wav"
-            with sf.SoundFile(self.source) as source:
+            with sf.SoundFile(self.source.path) as source:
                 if source.samplerate != self.rate or end > len(source):
-                    raise ValueError("WAVが変更されています。開き直してください。")
+                    raise ValueError("The WAV file has changed. Reopen it to continue.")
                 source.seek(first)
                 subtype = source.subtype
                 if subtype.startswith("PCM_"):
@@ -39,7 +39,7 @@ class ClipWriter(QThread):
                     while remaining and not self.isInterruptionRequested():
                         data = source.read(min(remaining, 65536), dtype=dtype, always_2d=True)
                         if not len(data):
-                            raise ValueError("指定した区間を読み込めません。")
+                            raise ValueError("Could not read the selected range.")
                         out.write(data)
                         remaining -= len(data)
         except (OSError, ValueError, sf.LibsndfileError) as exc:

@@ -71,7 +71,7 @@ class RealModelTests(unittest.TestCase):
             bad.write_text("not audio")
             with self.assertRaises(InputError):
                 read_wav(bad)
-            with self.assertRaisesRegex(InputError, "モデルがありません"):
+            with self.assertRaisesRegex(InputError, "phoneme transition model is missing"):
                 load_aligner(bad.with_suffix(".onnx"))
             with self.assertRaisesRegex(InputError, "SHA-256"):
                 load_aligner(bad)
