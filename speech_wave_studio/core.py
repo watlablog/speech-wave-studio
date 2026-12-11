@@ -82,7 +82,7 @@ def load_aligner(path: Path = MODEL):
         raise InputError("音素遷移モデルがありません。scripts/setup.sh を実行してください。")
     with path.open("rb") as stream:
         if hashlib.file_digest(stream, "sha256").hexdigest() != MODEL_HASH:
-            raise InputError("モデルのSHA-256が一致しません。READMEのセットアップ手順を確認してください。")
+            raise InputError("モデルのSHA-256が一致しません。モデルを退避し、scripts/setup.sh を再実行してください。")
     import pydomino
     return pydomino.Aligner(str(path))
 
